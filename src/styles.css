@@ -1,0 +1,72 @@
+:root {
+  color: #1f2937;
+  background: #f7f8fa;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 28px 16px 40px;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 1.6rem;
+  font-weight: 600;
+}
+
+.transactions-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.transaction-item {
+  display: grid;
+  gap: 4px;
+  padding: 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  background: #ffffff;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+  font-size: 0.94rem;
+}
+
+.transaction-item span {
+  line-height: 1.35;
+}
+
+.item-row {
+  display: grid;
+  grid-template-columns: 130px 1fr;
+  gap: 8px;
+}
+
+.item-label {
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.item-value {
+  color: #111827;
+}
+
+.status {
+  margin: 14px 0 0;
+  color: #4b5563;
+}
+
+.error {
+  color: #b91c1c;
+}
